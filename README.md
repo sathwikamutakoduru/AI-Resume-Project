@@ -51,3 +51,4 @@ Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
 2. Paste the target Job Description.
 3. Fill in your details (Name, Target Company, Recruiter).
 4. Click **Analyze my application** and let the AI build your personalized application package in seconds!
+# AI-Resume-Project-
